@@ -1,0 +1,80 @@
+/* Fallback styles for missing images */
+.hero-portrait:not([src]),
+.hero-portrait[src=""],
+.about-portrait:not([src]),
+.about-portrait[src=""],
+.portfolio-image img:not([src]),
+.portfolio-image img[src=""] {
+    background: linear-gradient(135deg, #F5DCE2 0%, #e8c8d0 100%);
+    border: 2px dashed #cbd5e0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6A4331;
+    font-size: 0.9rem;
+    text-align: center;
+    padding: 2rem;
+    min-height: 200px;
+}
+
+.hero-portrait:not([src])::before,
+.hero-portrait[src=""]::before {
+    content: "📸 Add your hero photo here";
+}
+
+.about-portrait:not([src])::before,
+.about-portrait[src=""]::before {
+    content: "👤 Add your portrait here";
+}
+
+.portfolio-image img:not([src])::before,
+.portfolio-image img[src=""]::before {
+    content: "🖼️ Add project image here";
+}
+
+/* Error handling for broken images */
+.hero-portrait[src*="images/"],
+.about-portrait[src*="images/"],
+.portfolio-image img[src*="images/"] {
+    background: #F5DCE2;
+    border: 2px dashed #cbd5e0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6A4331;
+    font-size: 0.9rem;
+    text-align: center;
+    padding: 1rem;
+}
+
+.hero-portrait[src*="images/"]::after {
+    content: "📸 Add hero-photo.jpg";
+}
+
+.about-portrait[src*="images/"]::after {
+    content: "👤 Add about-portrait.jpg";
+}
+
+.portfolio-image img[src*="project-1"]::after {
+    content: "🖼️ Add project-1.jpg";
+}
+
+.portfolio-image img[src*="project-2"]::after {
+    content: "🖼️ Add project-2.jpg";
+}
+
+.portfolio-image img[src*="project-3"]::after {
+    content: "🖼️ Add project-3.jpg";
+}
+
+.portfolio-image img[src*="project-4"]::after {
+    content: "🖼️ Add project-4.jpg";
+}
+
+.portfolio-image img[src*="project-5"]::after {
+    content: "🖼️ Add project-5.jpg";
+}
+
+.portfolio-image img[src*="project-6"]::after {
+    content: "🖼️ Add project-6.jpg";
+} 
